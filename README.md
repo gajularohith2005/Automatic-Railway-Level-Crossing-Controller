@@ -6,7 +6,8 @@ It closes the gate *before* the train arrives, keeps it shut until every train h
 
 Built for the **Online Internship on Analog and Digital VLSI Design Flow** (NIT Calicut × NIELIT), going from spec all the way through RTL, self-checking simulation, and gate-level synthesis.
 
-![Simulation waveform](sim/waveforms/crossing_sequence.png)
+<img width="1438" height="868" alt="crossing_overview" src="https://github.com/user-attachments/assets/410c7517-f1c1-4a97-9609-e6c68e24122d" />
+
 
 ---
 
