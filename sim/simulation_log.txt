@@ -1,0 +1,32 @@
+VCD info: dumpfile sim/waves.vcd opened for output.
+--- Test 1: reset state
+[PASS] t=46000  idle after reset: green, no alarm
+--- Test 2: normal crossing
+[PASS] t=86000  warning: road yellow + buzzer
+[PASS] t=136000  gate closing with road red
+[PASS] t=176000  train passing: gate closed, red, alarm on
+[PASS] t=276000  gate stays closed until exit sensor
+[PASS] t=316000  gate opening, road still red
+[PASS] t=376000  back to idle: road green, alarm off
+--- Test 3: back-to-back trains
+[PASS] t=646000  gate stays closed after first train leaves
+[PASS] t=686000  gate opens after second train leaves
+[PASS] t=746000  idle again
+--- Test 4: exit without entry
+[PASS] t=786000  FAULT: safe outputs
+[PASS] t=986000  FAULT is latched
+[PASS] t=1026000  reset clears FAULT
+--- Test 5: reset mid-crossing
+[PASS] t=1186000  reset returns to idle
+--- Test 6: simultaneous sensors in idle
+[PASS] t=1246000  FAULT on illegal sensor combination
+--- Test 7: exit before gate closed
+[PASS] t=1376000  FAULT: exit before gate closed
+--- Test 8: train arrives while gate opening
+[PASS] t=1636000  gate opening
+[PASS] t=1676000  gate reverses and closes again
+[PASS] t=1856000  clean finish after reversal
+=================================================
+ Checks: 19   Errors: 0  -> ALL TESTS PASSED
+=================================================
+tb/tb_level_crossing_controller.v:123: $finish called at 1856000 (1ps)
