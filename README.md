@@ -143,9 +143,5 @@ Open to VLSI and semiconductor internship and entry-level roles. Issues and sugg
 
 ---
 
-  <img src="assets/nitc_logo.png" height="48" alt="NIT Calicut">
-  &nbsp;&nbsp;&nbsp;
-  <img src="assets/nielit_logo.png" height="48" alt="NIELIT">
-</p>
 
 ⭐ If this helped you, a star is always appreciated.
