@@ -39,6 +39,8 @@ Built for the **Online Internship on Analog and Digital VLSI Design Flow** (NIT 
 - **Fails safe.** An exit with no entry, an exit before the gate is closed, or both sensors firing together in idle all trigger `FAULT`. Unknown state encodings fall into `FAULT` too.
 - **Safe by default.** Outputs default to road red, so any gap in the logic lands on the safe side.
 - **Clean inputs.** Sensors go through a synchroniser and an edge detector, so a long-held sensor only counts as one event.
+- <img width="2547" height="923" alt="fsm_state_diagram" src="https://github.com/user-attachments/assets/f5000b2a-043f-4b26-b133-4c501187a975" />
+
 
 ---
 
